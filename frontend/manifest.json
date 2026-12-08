@@ -1,0 +1,9 @@
+{
+  "name": "學生理財導航 — FinTech & AI 財務輔助系統",
+  "short_name": "學生理財導航",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F3F6F4",
+  "theme_color": "#14532D",
+  "description": "專為 18-24 歲大專院校學生設計的智慧記帳、動態預算、儲蓄規劃與 AI 財務助理系統"
+}

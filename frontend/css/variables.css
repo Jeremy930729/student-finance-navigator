@@ -1,0 +1,33 @@
+:root {
+  /* 企劃書森林綠品牌色系 */
+  --primary: #14532d;
+  --primary-light: #166534;
+  --primary-soft: #dcfce7;
+  --primary-tint: #f0fdf4;
+  --accent: #0f766e;
+
+  /* 中性背景與文字層級 */
+  --bg-page: #e5ece8;
+  --bg-shell: #f6f9f7;
+  --bg-card: #ffffff;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --text-subtle: #64748b;
+  --border: #e2e8f0;
+
+  /* 語意狀態色 */
+  --success: #15803d;
+  --warning: #b45309;
+  --warning-bg: #fef3c7;
+  --danger: #b91c1c;
+  --danger-bg: #fee2e2;
+  --info: #0369a1;
+  --info-bg: #e0f2fe;
+
+  /* 尺寸與陰影 */
+  --radius-lg: 18px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 8px 24px rgba(20, 83, 45, 0.12);
+}
